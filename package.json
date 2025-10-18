@@ -1,0 +1,20 @@
+{
+  "name": "galileo-workos-ai-pm-server",
+  "version": "1.0.0",
+  "description": "Slack-connected AI PM backend using Galileo, WorkOS flags, Browser Use automation, and SQLite logging",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js"
+  },
+  "dependencies": {
+    "@slack/bolt": "^3.17.0",
+    "axios": "^1.7.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "node-cron": "^3.0.3",
+    "sqlite3": "^5.1.7"
+  }
+}
